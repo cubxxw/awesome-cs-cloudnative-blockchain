@@ -364,6 +364,7 @@ CS 系列选自[🎉awesome-cs-course](https://github.com/cubxxw/awesome-cs-cour
 
 + [x] [🔗区块链公益项目（NFT+私链/联盟链/私链）](blockchain/区块链公益项目/README.md)
 + [x] [🔗共识算法——Go语言实现](./blockchain/README.md)
++ [x] [🔗 Chain.Love — Web3 Infrastructure Directory](https://chain.love/) — Discover and compare RPC providers, indexers, explorers, bridges, wallets and other Web3 infrastructure services across networks.
 
 <br>
 
