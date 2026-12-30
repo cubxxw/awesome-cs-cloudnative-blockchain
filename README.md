@@ -365,6 +365,7 @@ CS 系列选自[🎉awesome-cs-course](https://github.com/cubxxw/awesome-cs-cour
 + [x] [🔗区块链公益项目（NFT+私链/联盟链/私链）](blockchain/区块链公益项目/README.md)
 + [x] [🔗共识算法——Go语言实现](./blockchain/README.md)
 + [x] [🔗 Chain.Love — Web3 Infrastructure Directory](https://chain.love/) — Discover and compare RPC providers, indexers, explorers, bridges, wallets and other Web3 infrastructure services across networks.
++ [x] [🔗 Ours — BNB Smart Chain Pyth 50x Perpetual DEX & MCP](https://github.com/oursmemeg-dev/ours-mcp) — BNB Smart Chain 主网（`chainId 56`，DefiLlama TVL `#22978` & Volume `#12441` 已合并）非托管永续合约 DEX 与 48/50 工具 MCP 服务，支持 `BTC, ETH, BNB, SOL, 24/7 XAU Gold` 5 大 Pyth 50x 标的、`0.02%` 多空平衡激励费率 / `2.5 bps` 纯点差模式及 `OLP/OLV` 隔离金库；主网 MCP `https://api.ours.meme/api/mcp`，免费 10M USDC 测试网沙盒 `https://devapi.ours.meme/api/mcp`。
 
 <br>
 
